@@ -3,7 +3,7 @@ Description=Systemd-boot btrfs service monitoring /.snapshots/
 
 [Path]
 PathChanged=/.snapshots/
-Unit=systemd-boot-btrfs.servive
+Unit=systemd-boot-btrfs.service
 
 [Install]
 WantedBy=multi-user.target
